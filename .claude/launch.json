@@ -1,0 +1,65 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "tainan-food-map",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["serve", "-p", "3457", "."],
+      "port": 3457
+    },
+    {
+      "name": "stock-dashboard",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["serve", "-p", "3456", "."],
+      "port": 3456
+    },
+    {
+      "name": "cheapfly",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["cheap-flight-finder/server.js"],
+      "port": 3000
+    },
+    {
+      "name": "fitness-menu",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev", "--prefix", "fitness-menu"],
+      "port": 5173
+    },
+    {
+      "name": "tainan-house-price",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["serve", "-p", "3460", "tainan-house-price"],
+      "port": 3460
+    },
+    {
+      "name": "Web-game-dev",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["serve", "-p", "4321", "Web-game-dev"],
+      "port": 4321
+    },
+    {
+      "name": "expedition-dashboard",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["serve", "-p", "4322", "expedition-dashboard"],
+      "port": 4322
+    },
+    {
+      "name": "ceec-vocab",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["serve", "-p", "4323", "ceec-vocab"],
+      "port": 4323
+    },
+    {
+      "name": "diving-trip",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["serve", "-p", "4326", "diving-trip"],
+      "port": 4326
+    },
+    {
+      "name": "trip-planner",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["serve", "-p", "4325", "trip-planner"],
+      "port": 4325
+    }
+  ]
+}
